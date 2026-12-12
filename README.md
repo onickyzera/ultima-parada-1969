@@ -1,51 +1,80 @@
-# Natural ou Fake Natty? Como Vencer na Era das IAs Generativas
+# Última parada, 1969 🚘🌙
 
-## 🚀 Introdução
+Uma noite chuvosa, um posto à beira da estrada e um clássico que parece ter atravessado o tempo.
 
-> Woooow! Look at this 👀
+![Imagem criada com IA: Mustang laranja em um posto antigo à noite, com reflexos no asfalto molhado](assets/ultima-parada-1969.png)
 
-Olá pessoal, Venilton da DIO aqui! Inspirado na hype _"Natty or Not"_ do fisiculturismo, este Lab da DIO te convida a conhecer o mundo das IAs Generativas, explorando o potencial dessas tendências tecnológicas incríveis!
-
-## 🎯 Bora Pro Desafio!? Você Já Venceu 💪🤓
-
-### Objetivos
-
-1. **Explorar IAs Generativas**: Utilize essas tecnologias para criar conteúdos que sejam o mais realista possível. Seja criativo! Você pode produzir imagens, textos, áudios, vídeos ou combinações de tudo isso!
-1. **Potfólio de Projetos**:
-    1. Faça o "fork" deste repositório, criando uma cópia em seu GitHub pessoal;
-    2. Edite seu README com os detalhes do seu projeto, siga nosso [Template](#template) (é só copiar, colar e preencher);
-    3. Submeta o link do seu repositório na plataforma da DIO. Pronto, você acabou de fortalecer seu portfólio de projetos nos perfis do GitHub e DIO 🚀
-1. **Efeito de Rede**: Compartilhe seus resultados nas redes sociais com a hashtag **#LabDIONattyOrNot**. Não esqueça de nos marcar: [DIO](https://www.linkedin.com/school/dio-makethechange) e [falvojr](https://www.linkedin.com/in/falvojr).
-
-### Template
-
-```markdown
-# Título do Projeto Extremamente Aesthetic ;)
+> **Imagem gerada por inteligência artificial.** Esta cena é ficcional e não representa uma fotografia documental nem uma campanha oficial da Ford.
 
 ## 📒 Descrição
-Breve descrição do seu projeto
+
+**Última parada, 1969** é um estudo de imagem automotiva criado para o desafio **Natural ou Fake Natty? Como Vencer na Era das IAs Generativas**, da DIO.
+
+A proposta foi criar uma imagem com aparência de fotografia editorial: um Ford Mustang Boss 302 de 1969, laranja com faixas pretas, estacionado em um posto antigo depois da chuva. A composição combina iluminação quente, ambiente noturno e reflexos no asfalto para construir uma atmosfera cinematográfica.
+
+O objetivo é explorar como a direção de arte expressa em um prompt pode orientar uma IA generativa na criação de uma cena visualmente convincente.
 
 ## 🤖 Tecnologias Utilizadas
-Liste as IAs Generativas e outras ferramentas usadas
+
+- **Gerador de imagens integrado ao OpenAI Codex:** geração da imagem a partir de uma descrição textual.
+- **OpenAI Codex:** assistência na elaboração do prompt e na documentação do projeto.
+- **Markdown:** organização do README e do registro do prompt.
+- **GitHub:** repositório de entrega e apresentação do projeto.
+
+A imagem final foi gerada do zero, sem usar o modelo 3D do carro, renders do Blender ou fotografias de referência como entrada. Não houve edição no Photoshop.
 
 ## 🧐 Processo de Criação
-Descreva como você criou o conteúdo
+
+### 1. Conceito visual
+
+Definição de uma cena noturna com linguagem de revista automotiva: carro clássico, posto envelhecido, luzes de tungstênio e piso molhado. O contraste entre os tons quentes do posto e o azul escuro do ambiente orientou a atmosfera.
+
+### 2. Construção do prompt
+
+O prompt descreveu o carro, o ambiente, o enquadramento baixo em três quartos dianteiro e a aparência dos materiais. Também especificou reflexos coerentes, detalhes de superfície, vidros transparentes e controle das altas luzes.
+
+Para reduzir a aparência artificial, foram incluídas restrições contra materiais plásticos, carroceria deformada, reflexos estourados e estética de videogame.
+
+O texto completo enviado à ferramenta está em **[PROMPT.md](PROMPT.md)**.
+
+### 3. Geração e seleção
+
+Foi gerada uma imagem para este conceito. A avaliação visual considerou o enquadramento do carro, a relação entre iluminação e materiais e a integração dos reflexos com o cenário. A imagem selecionada foi preservada sem retoques posteriores.
+
+### 4. Preparação da entrega
+
+Organização da imagem e do prompt em um repositório com caminhos relativos, permitindo visualizar o resultado diretamente neste README.
 
 ## 🚀 Resultados
-Apresente os resultados do seu projeto
 
-## 💭 Reflexão (Opcional)
-Comente sobre o desafio de criar algo 'natty' com IA.
+O resultado é uma imagem de **1536 × 1024 pixels**, em formato PNG e proporção 3:2, com uma cena ficcional de fotografia automotiva.
+
+- **[Abrir a imagem em tamanho original](assets/ultima-parada-1969.png)**
+- **[Consultar o prompt completo](PROMPT.md)**
+
+Os principais elementos explorados foram a pintura laranja em contraste com a noite, os reflexos fragmentados nas poças e a iluminação do posto sobre os cromados e a carroceria.
+
+Embora busque realismo, a imagem é uma interpretação generativa. Inscrições, emblemas e detalhes do veículo podem apresentar diferenças em relação ao modelo histórico.
+
+## 💭 Reflexão
+
+Criar algo que pareça “natty” com IA exige mais do que pedir uma imagem realista. É preciso descrever como a luz interage com os materiais, como a câmera observa a cena e quais detalhes tornam o ambiente convincente.
+
+Neste projeto, o prompt funcionou como uma orientação de direção de arte. A IA produziu a imagem, enquanto as escolhas de conceito, atmosfera e enquadramento definiram o que se pretendia comunicar. O exercício também reforçou a importância de declarar o uso de IA, mesmo quando o resultado busca parecer uma fotografia.
+
+## 📁 Arquivos do projeto
+
+```text
+ultima-parada-1969/
+├── README.md
+├── PROMPT.md
+├── ENTREGA.md
+└── assets/
+    └── ultima-parada-1969.png
 ```
 
-### Exemplos e Insigths
+## 🔗 Referência
 
-- [E-BOOK](/exemplos/E-BOOK.md)
-- [Podcast](/exemplos/PODCAST.md)
-- [Vídeo (Avatar Virtual)](/exemplos/VIDEO.md)
+Projeto desenvolvido para o [Lab Natty or Not da DIO](https://github.com/digitalinnovationone/lab-natty-or-not).
 
-## Links Interessantes
-
-[Base10: If You’re Not First, You’re Last: How AI Becomes Mission Critical](https://base10.vc/post/generative-ai-mission-critical/)
-
-![Base10's Trend Map Generative AI](https://github.com/digitalinnovationone/lab-natty-or-not/assets/730492/f4df26e8-f8f7-4419-8252-c69d73ea930c)
+**#LabDIONattyOrNot**
