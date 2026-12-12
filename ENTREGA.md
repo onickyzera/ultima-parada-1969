@@ -1,6 +1,6 @@
 # Como entregar na DIO
 
-O conteúdo final está pronto nesta pasta. A publicação no GitHub e a submissão na DIO ainda precisam ser realizadas.
+O projeto já foi publicado em um fork público: **[onickyzera/ultima-parada-1969](https://github.com/onickyzera/ultima-parada-1969)**. Agora falta enviar esse link na plataforma da DIO. As instruções abaixo ficam como referência para o processo de publicação.
 
 ## 1. Crie seu fork
 
